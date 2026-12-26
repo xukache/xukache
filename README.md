@@ -32,6 +32,13 @@
   在 Windows 上用 sing-box 给不同网站选节点。
 </p>
 
+<p>
+  <img align="left" src="assets/pineveil.svg" width="46" height="46" alt="">
+  <strong><a href="https://github.com/xukache/linux-mint-themes">松霭 Pineveil</a></strong> &nbsp;·&nbsp;
+  <a href="https://github.com/xukache/linux-mint-themes/releases/latest/download/Pineveil.tar.xz">下载</a><br>
+  Linux Mint 深浅主题，含松绿图标和五款指针。
+</p>
+
 <hr>
 
 <p>
