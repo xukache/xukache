@@ -1,47 +1,38 @@
-# Hi, I'm Xukache
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/studio-night.png">
+  <img src="assets/studio-sunset.png" width="100%" alt="Xukache · 红帽衫程序员在窗边写代码，橘猫睡在键盘旁">
+</picture>
 
-  AI Agent systems, developer tools, and practical workflows.
+<p align="center">
+  <strong>你好，我是阿栩。</strong> 为了弄懂 AI Agent 是怎么工作的，我决定从零写一个。
+</p>
 
-  我正在构建：
+<h3><img src="assets/star.svg" width="20" height="20" alt=""> 精选项目</h3>
 
-  - Agent Kernel：探索 Agent、Workflow、Tool、Memory、Model 与 Runtime 的系统化设计
-  - Agent Skills：把需求分析、项目规范、简历优化和内容生产沉淀成可复用能力
-  - AI 产品工作流：让复杂的软件开发过程更清晰、更可执行
-  - 我也在微信公众号【阿栩学AI】分享AI学习、Agent系统和AI编程实践。
+<p>
+  <img align="left" src="assets/terminal.svg" width="46" height="46" alt="">
+  <strong><a href="https://github.com/xukache/xukache-agent-kernel">Agent Kernel</a></strong> &nbsp;·&nbsp;
+  <a href="https://github.com/xukache/xukache-agent-kernel/blob/main/docs/architecture.md">架构设计</a><br>
+  用 Python 拆解 Agent 的工具调用、记忆与工作流。
+</p>
 
-  ## Featured Projects
+<p>
+  <img align="left" src="assets/chest.svg" width="46" height="46" alt="">
+  <strong><a href="https://github.com/xukache/everything-xukache-skills">Agent Skills</a></strong> &nbsp;·&nbsp;
+  <a href="https://github.com/xukache/everything-xukache-skills/tree/main/skills/ai-coding-task-planner">任务拆解</a><br>
+  把需求拆解、文档维护和文章配图做成可复用的技能。
+</p>
 
-  ### [xukache-agent-kernel](https://github.com/xukache/xukache-agent-kernel)
+<p>
+  <img align="left" src="assets/feather.svg" width="46" height="46" alt="">
+  <strong><a href="https://github.com/xukache/sing-box-local-manager">飞羽 Feiyu</a></strong> &nbsp;·&nbsp;
+  <a href="https://github.com/xukache/sing-box-local-manager/releases/latest/download/Feiyu-windows-x64.zip">下载便携版</a><br>
+  在 Windows 上用 sing-box 给不同网站选节点。
+</p>
 
-  一个通用 Agent Kernel 项目，围绕 Agent 系统的核心原语和执行层展开，探索从 Model 到完整 Agent 系统的演进路径。
+<hr>
 
-  `Python` `Agent Runtime` `Workflow` `Tool` `Memory` `Model`
-
-  ### [everything-xukache-skills](https://github.com/xukache/everything-xukache-skills)
-
-  我的 Agent Skills 集合，包含：
-
-  - `pm-workflow`：AI 产品开发工作流
-  - `project-standards-bootstrap`：项目规范、DEV_SPEC 和架构治理
-  - `resume-optimizer`：简历优化与面试表达
-  - `code-documentation`：项目文档维护
-  - 微信文章生产与视觉创作相关 Skills
-
-  ## Current Focus
-
-  - Agent system architecture
-  - Multi-agent workflows
-  - Developer tools for AI-assisted development
-  - Specification-driven development
-  - Reusable Agent Skills
-  - Practical AI product engineering
-
-  ## Selected Links
-
-  - [GitHub](https://github.com/xukache)
-  - [Agent Kernel](https://github.com/xukache/xukache-agent-kernel)
-  - [Agent Skills](https://github.com/xukache/everything-xukache-skills)
-  - 微信公众号：阿栩学AI
-
-  ![Profile views](https://komarev.com/ghpvc/?username=xukache&style=flat-square&color=blue)
-
+<p>
+  <img align="right" alt="Profile views" src="https://komarev.com/ghpvc/?username=xukache&amp;style=flat-square&amp;color=a13a3a">
+  公众号 <strong>阿栩学AI</strong> 分享我的 AI 编程与 Agent 开发笔记。
+</p>
