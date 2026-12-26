@@ -1,5 +1,7 @@
 <picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/studio-night-motion.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/studio-night.png">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/studio-sunset-motion.png">
   <img src="assets/studio-sunset.png" width="100%" alt="Xukache · 红帽衫程序员在窗边写代码，橘猫睡在键盘旁">
 </picture>
 
